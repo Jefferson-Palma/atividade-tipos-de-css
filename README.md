@@ -1,2 +1,2 @@
-# atividade-tipos-de-css
-Repositório destinado para a entrega da tarefa sobre tipos de css.
+# tipos-de-css
+Exercício sobre os tipos de CSS: inline, embutido e externo.
